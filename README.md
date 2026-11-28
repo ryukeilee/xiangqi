@@ -27,6 +27,8 @@ open index.html     # macOS
 
 或者直接下载 [index.html](index.html)，双击打开。
 
+打开后也可用界面按钮操作：点击「新游戏」开始新对局；点击「悔棋」撤销落子（人机对战下一次回退一个回合）。
+
 ### 功能特性
 
 **🎮 游戏模式**
@@ -133,6 +135,8 @@ open index.html     # macOS
 ```
 
 Or download [index.html](index.html) directly and open it.
+
+You can also use the on-screen buttons: 新游戏 (New Game) starts a fresh game; 悔棋 (Undo) takes back a move (in PvAI mode one click undoes a full round).
 
 ### Features
 
